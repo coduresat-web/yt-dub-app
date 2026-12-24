@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-multipart
+yt-dlp
+faster-whisper
+edge-tts
